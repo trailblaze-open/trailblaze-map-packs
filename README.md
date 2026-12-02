@@ -12,4 +12,4 @@ Offline maps of India for the TrailBlaze app (and anyone else): one file for all
 
 ## Building
 
-See [.github/workflows/monthly.yml](.github/workflows/monthly.yml): Java 21, Planetiler, `pmtiles`, `osmium-tool`, about 20 GB of disk and an hour or two.
+See [.github/workflows/monthly.yml](.github/workflows/monthly.yml): Java 25, Planetiler, `pmtiles`, `osmium-tool`, about 20 GB of disk and an hour or two.
