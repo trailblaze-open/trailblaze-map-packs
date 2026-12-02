@@ -94,7 +94,7 @@ jobs:
           echo "TAG=$TAG" >> "$GITHUB_ENV"
           node tools/manifest.mjs out regions/states.json "$TAG" "${{ github.repository }}" "$HF_REPO"
 
-      - name: Release (files over 2 GB can't be attached: those are on Hugging Face only)
+      - name: "Release (files over 2 GB can't be attached; those are on Hugging Face only)"
         run: |
           small=$(find out -name '*.pmtiles' -size -1990M | sort)
           gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
