@@ -42,6 +42,26 @@
       ]
     },
     {
+      "id": "arunachal-pradesh",
+      "name": "Arunachal Pradesh",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        91.5,
+        26.6,
+        97.5,
+        29.5
+      ],
+      "bytes": 41170500,
+      "approximate": true,
+      "sha256": "c50bef036aa4d8886a226da8fe0812564408b5c3d0a598aafc1f7c056b05c082",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/arunachal-pradesh.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/arunachal-pradesh.pmtiles"
+      ]
+    },
+    {
       "id": "assam",
       "name": "Assam",
       "kind": "vector",
@@ -246,7 +266,6 @@
       "bytes": 2169206853,
       "sha256": "3c25329ae75fb9cb5148c26b7c44a6d6800b12eaaa308bf780b0442cd23c1a01",
       "urls": [
-        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/india.pmtiles",
         "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/india.pmtiles"
       ]
     },
@@ -289,44 +308,6 @@
       ]
     },
     {
-      "id": "kaduvanur-puducherry",
-      "name": "Kaduvanur (Puducherry)",
-      "kind": "vector",
-      "schema": "openmaptiles",
-      "maxzoom": 14,
-      "bbox": [
-        79.6927,
-        11.8124,
-        79.704,
-        11.8245
-      ],
-      "bytes": 435568,
-      "sha256": "21a434dd79f5c7dfe8f39cb18280ff6d0c9cd98ab1eb2987ebdc644fdc6c38c5",
-      "urls": [
-        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/kaduvanur-puducherry.pmtiles",
-        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/kaduvanur-puducherry.pmtiles"
-      ]
-    },
-    {
-      "id": "karnataka-maharashtra-border",
-      "name": "Karnataka - Maharashtra border",
-      "kind": "vector",
-      "schema": "openmaptiles",
-      "maxzoom": 14,
-      "bbox": [
-        74.2657,
-        15.7862,
-        74.3144,
-        15.8303
-      ],
-      "bytes": 640380,
-      "sha256": "77c64e2c33ec8ffef5c7a9938889c68f173bf498d3bf4c825af930bde4cae407",
-      "urls": [
-        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/karnataka-maharashtra-border.pmtiles",
-        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/karnataka-maharashtra-border.pmtiles"
-      ]
-    },
-    {
       "id": "karnataka",
       "name": "Karnataka",
       "kind": "vector",
@@ -365,6 +346,26 @@
       ]
     },
     {
+      "id": "ladakh",
+      "name": "Ladakh",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        75.2,
+        32.2,
+        80.4,
+        36
+      ],
+      "bytes": 40213801,
+      "approximate": true,
+      "sha256": "9ba59950e51911b989c50c2ff3f3cf199453ee4de65d5228d22453b9de5856dc",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/ladakh.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/ladakh.pmtiles"
+      ]
+    },
+    {
       "id": "lakshadweep",
       "name": "Lakshadweep",
       "kind": "vector",
@@ -400,25 +401,6 @@
       "urls": [
         "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/madhya-pradesh.pmtiles",
         "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/madhya-pradesh.pmtiles"
-      ]
-    },
-    {
-      "id": "maghval-nagar-haveli-border",
-      "name": "Maghval – Nagar Haveli border",
-      "kind": "vector",
-      "schema": "openmaptiles",
-      "maxzoom": 14,
-      "bbox": [
-        72.9864,
-        20.2142,
-        73.0128,
-        20.2373
-      ],
-      "bytes": 405420,
-      "sha256": "a4e7fa56b278a11997b80280ae7f545c72192d07b77ce63d7207a9bc1380dc65",
-      "urls": [
-        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/maghval-nagar-haveli-border.pmtiles",
-        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/maghval-nagar-haveli-border.pmtiles"
       ]
     },
     {
@@ -514,25 +496,6 @@
       "urls": [
         "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/nagaland.pmtiles",
         "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/nagaland.pmtiles"
-      ]
-    },
-    {
-      "id": "nettapakkam-puducherry",
-      "name": "Nettapakkam (Puducherry)",
-      "kind": "vector",
-      "schema": "openmaptiles",
-      "maxzoom": 14,
-      "bbox": [
-        79.5994,
-        11.8504,
-        79.6623,
-        11.8913
-      ],
-      "bytes": 605799,
-      "sha256": "a83b418555c3f457486a669c13d25897116668bad4282e7a59022ba3786ca31b",
-      "urls": [
-        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/nettapakkam-puducherry.pmtiles",
-        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/nettapakkam-puducherry.pmtiles"
       ]
     },
     {
