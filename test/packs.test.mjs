@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { bboxOf, slug, statesFrom } from '../tools/states.mjs';
-import { manifest } from '../tools/manifest.mjs';
+import { bboxOf, fallbacksFor, slug, statesFrom } from '../tools/states.mjs';
+import { manifest, GITHUB_MAX } from '../tools/manifest.mjs';
 
 const square = (w, s, e, n) => ({ type: 'Polygon', coordinates: [[[w, s], [e, s], [e, n], [w, n], [w, s]]] });
 
@@ -15,6 +15,7 @@ test("India's states only, by English name, one each", () => {
     { properties: { boundary: 'administrative', admin_level: '4', name: 'Koshi Province', 'ISO3166-2': 'NP-P1' }, geometry: square(86, 26.5, 88.2, 28) },
     { properties: { boundary: 'administrative', admin_level: '6', name: 'Kolkata' }, geometry: square(88.2, 22.4, 88.5, 22.7) },
     { properties: { boundary: 'administrative', admin_level: '4', name: 'Kerala', 'ISO3166-2': 'IN-KL' }, geometry: square(75, 9, 75.1, 9.1) },
+    { properties: { boundary: 'administrative', admin_level: '4', name: 'Karnataka - Maharashtra border' }, geometry: square(74, 15, 74.1, 15.1) },
   ] });
   assert.deepEqual(states.map((s) => s.slug), ['kerala', 'west-bengal']);
   assert.deepEqual(bboxOf(states[1].feature.geometry), [85.8, 21.5, 89.9, 27.2]);
@@ -37,4 +38,19 @@ test('the manifest lists each pack with its size, checksum, area and both places
     'https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/kerala.pmtiles',
   ]);
   assert.equal(m.packs.find((p) => p.id === 'india').name, 'All of India');
+});
+
+test('states whose border could not be built get a box', () => {
+  const missing = fallbacksFor(new Set(['IN-JK', 'IN-AR']));
+  assert.deepEqual(missing.map((m) => m.slug), ['ladakh']);
+  assert.equal(missing[0].bbox.length, 4);
+});
+
+test('a pack over 2 GB is offered from Hugging Face only', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'packs-big-'));
+  writeFileSync(join(dir, 'india.pmtiles'), 'x');
+  const { truncateSync } = await import('node:fs');
+  truncateSync(join(dir, 'india.pmtiles'), GITHUB_MAX + 1);
+  const m = await manifest({ dir, states: [], tag: 't', repo: 'o/r', hf: 'o/h', built: 'd' });
+  assert.deepEqual(m.packs[0].urls, ['https://huggingface.co/datasets/o/h/resolve/main/t/india.pmtiles']);
 });

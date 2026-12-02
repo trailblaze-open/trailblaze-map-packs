@@ -12,12 +12,16 @@ export async function sha256(file) {
   return h.digest('hex');
 }
 
+/** GitHub takes release files up to 2 GB; bigger ones are on Hugging Face only. */
+export const GITHUB_MAX = 1990 * 1024 * 1024;
+
 export async function manifest({ dir, states, tag, repo, hf, built = new Date().toISOString().slice(0, 10) }) {
   const bySlug = new Map(states.map((s) => [s.slug, s]));
   const packs = [];
   for (const name of readdirSync(dir).filter((n) => n.endsWith('.pmtiles')).sort()) {
     const slug = name.replace(/\.pmtiles$/, '');
     const state = bySlug.get(slug);
+    const bytes = statSync(join(dir, name)).size;
     packs.push({
       id: slug,
       name: slug === 'india' ? 'All of India' : state?.name ?? slug,
@@ -25,10 +29,11 @@ export async function manifest({ dir, states, tag, repo, hf, built = new Date().
       schema: 'openmaptiles',
       maxzoom: 14,
       bbox: slug === 'india' ? [68, 6, 97.5, 37.5] : state?.bbox ?? null,
-      bytes: statSync(join(dir, name)).size,
+      bytes,
+      ...(state?.approximate ? { approximate: true } : {}),
       sha256: await sha256(join(dir, name)),
       urls: [
-        `https://github.com/${repo}/releases/download/${tag}/${name}`,
+        ...(bytes <= GITHUB_MAX ? [`https://github.com/${repo}/releases/download/${tag}/${name}`] : []),
         ...(hf ? [`https://huggingface.co/datasets/${hf}/resolve/main/${tag}/${name}`] : []),
       ],
     });

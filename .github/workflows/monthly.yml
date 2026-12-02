@@ -80,6 +80,12 @@ jobs:
             s=$(basename "$f" .geojson)
             ./pmtiles extract out/india.pmtiles "out/$s.pmtiles" --region="$f"
           done
+          # States whose border couldn't be built: by their box.
+          for f in regions/*.bbox; do
+            [ -e "$f" ] || continue
+            s=$(basename "$f" .bbox)
+            ./pmtiles extract out/india.pmtiles "out/$s.pmtiles" --bbox="$(cat "$f")"
+          done
           ls -la out
 
       - name: Manifest
@@ -88,12 +94,11 @@ jobs:
           echo "TAG=$TAG" >> "$GITHUB_ENV"
           node tools/manifest.mjs out regions/states.json "$TAG" "${{ github.repository }}" "$HF_REPO"
 
-      - name: Release (files over 2 GB can't be attached and are left to Hugging Face)
+      - name: Release (files over 2 GB can't be attached: those are on Hugging Face only)
         run: |
-          mkdir -p big
-          find out -name '*.pmtiles' -size +1990M -print -exec mv {} big/ \;
+          small=$(find out -name '*.pmtiles' -size -1990M | sort)
           gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
-          gh release create "$TAG" out/*.pmtiles out/manifest.json --title "Map packs $(date -u +%B\ %Y)" \
+          gh release create "$TAG" $small out/manifest.json --title "Map packs $(date -u +%B\ %Y)" \
             --notes "Offline maps for India from OpenStreetMap (© OpenStreetMap contributors, ODbL), built $(date -u +%F). manifest.json lists every pack with its size and SHA-256."
 
       - name: Copy to Hugging Face
@@ -106,6 +111,10 @@ jobs:
           api = HfApi(token=os.environ["HF_TOKEN"])
           repo = os.environ["HF_REPO"]
           api.create_repo(repo, repo_type="dataset", exist_ok=True)
+          try:  # a rebuild of the month replaces its folder entirely
+              api.delete_folder(repo_id=repo, repo_type="dataset", path_in_repo=os.environ["TAG"], commit_message="Rebuilding")
+          except Exception:
+              pass
           api.upload_folder(repo_id=repo, repo_type="dataset", folder_path="out", path_in_repo=os.environ["TAG"],
                             commit_message=f"Map packs {os.environ['TAG']}")
           api.upload_file(repo_id=repo, repo_type="dataset", path_or_fileobj="out/manifest.json", path_in_repo="manifest.json",
