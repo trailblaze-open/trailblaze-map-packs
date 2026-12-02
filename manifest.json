@@ -1,0 +1,748 @@
+{
+  "built": "2026-12-02",
+  "tag": "packs-2026-12",
+  "attribution": "© OpenStreetMap contributors (ODbL); OpenMapTiles schema; built with Planetiler",
+  "packs": [
+    {
+      "id": "andaman-and-nicobar-islands",
+      "name": "Andaman and Nicobar Islands",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        92.2042,
+        6.7563,
+        94.2773,
+        13.6753
+      ],
+      "bytes": 4266238,
+      "sha256": "4237540d6f659a0502c1731c0df74f902fe589e40fc8df30db88c7860a3dcc8a",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/andaman-and-nicobar-islands.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/andaman-and-nicobar-islands.pmtiles"
+      ]
+    },
+    {
+      "id": "andhra-pradesh",
+      "name": "Andhra Pradesh",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        76.7601,
+        12.6239,
+        84.7658,
+        19.1668
+      ],
+      "bytes": 155264035,
+      "sha256": "f2042d19422c5621df70c1266adca3eb59df35fd8beaa45d5d0b1060572a32ef",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/andhra-pradesh.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/andhra-pradesh.pmtiles"
+      ]
+    },
+    {
+      "id": "assam",
+      "name": "Assam",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        89.6986,
+        24.136,
+        96.0124,
+        27.9712
+      ],
+      "bytes": 53563540,
+      "sha256": "4c64aa3fb052c4b05aae2f46470b95aceea37b5155d91dbf8324c7e1c877e237",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/assam.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/assam.pmtiles"
+      ]
+    },
+    {
+      "id": "bihar",
+      "name": "Bihar",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        83.3213,
+        24.2857,
+        88.2938,
+        27.5216
+      ],
+      "bytes": 74850747,
+      "sha256": "8a0e3cc36ba92d3b6d74cb90d7873613087432655781dc14e7be9caf97c5a7bd",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/bihar.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/bihar.pmtiles"
+      ]
+    },
+    {
+      "id": "chandigarh",
+      "name": "Chandigarh",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        76.705,
+        30.665,
+        76.849,
+        30.795
+      ],
+      "bytes": 2410509,
+      "sha256": "d35371b83ab5ba7252813d46bc4b0994e9d2a7eea7f4eba4f092501784493280",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/chandigarh.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/chandigarh.pmtiles"
+      ]
+    },
+    {
+      "id": "chhattisgarh",
+      "name": "Chhattisgarh",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        80.2442,
+        17.7822,
+        84.396,
+        24.1067
+      ],
+      "bytes": 51485485,
+      "sha256": "df68db9c5eb288b9c32bdf730de67398d1cb8d1a3902b0e95b7b2c9eae6779a6",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/chhattisgarh.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/chhattisgarh.pmtiles"
+      ]
+    },
+    {
+      "id": "dadra-and-nagar-haveli-and-daman-and-diu",
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        70.8735,
+        20.0474,
+        73.2178,
+        20.7678
+      ],
+      "bytes": 1750109,
+      "sha256": "dceb6b2201b710d0cb90416f2ec700044cba68ac2352f9eebbfb72176492a233",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/dadra-and-nagar-haveli-and-daman-and-diu.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/dadra-and-nagar-haveli-and-daman-and-diu.pmtiles"
+      ]
+    },
+    {
+      "id": "delhi",
+      "name": "Delhi",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        76.8388,
+        28.4046,
+        77.3453,
+        28.8834
+      ],
+      "bytes": 17009553,
+      "sha256": "a86a49c4e999fba2b412712673983cfbed9458689bb55971ad1f1120bfeb1ce2",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/delhi.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/delhi.pmtiles"
+      ]
+    },
+    {
+      "id": "goa",
+      "name": "Goa",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        73.6756,
+        14.7529,
+        74.3361,
+        15.8008
+      ],
+      "bytes": 10079106,
+      "sha256": "c6d0b07e894252f1a980f772328d37c3ec6b810cddca86bdd85d7033e9bc8e23",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/goa.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/goa.pmtiles"
+      ]
+    },
+    {
+      "id": "gujarat",
+      "name": "Gujarat",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        68.1757,
+        20.1195,
+        74.4764,
+        24.7119
+      ],
+      "bytes": 86840016,
+      "sha256": "f60c2fc46a787627c9d289ee762940fa10835ac54c454941576ee7c5386945c7",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/gujarat.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/gujarat.pmtiles"
+      ]
+    },
+    {
+      "id": "haryana",
+      "name": "Haryana",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        74.4735,
+        27.6526,
+        77.6021,
+        30.9288
+      ],
+      "bytes": 45666955,
+      "sha256": "af8cf26e941506c5c3ffed4c4b4bdb05317c4cc231cda4b7eb963288b2bc5749",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/haryana.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/haryana.pmtiles"
+      ]
+    },
+    {
+      "id": "himachal-pradesh",
+      "name": "Himachal Pradesh",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        75.594,
+        30.3772,
+        79.0124,
+        33.2565
+      ],
+      "bytes": 48230154,
+      "sha256": "e302f98b030207faf82fca42e2c78f3c97daafc38a33bacc8c94b3e7b6c01721",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/himachal-pradesh.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/himachal-pradesh.pmtiles"
+      ]
+    },
+    {
+      "id": "india",
+      "name": "All of India",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        68,
+        6,
+        97.5,
+        37.5
+      ],
+      "bytes": 2169206853,
+      "sha256": "3c25329ae75fb9cb5148c26b7c44a6d6800b12eaaa308bf780b0442cd23c1a01",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/india.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/india.pmtiles"
+      ]
+    },
+    {
+      "id": "jammu-and-kashmir",
+      "name": "Jammu and Kashmir",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        73.75,
+        32.2764,
+        76.7803,
+        34.7871
+      ],
+      "bytes": 31387367,
+      "sha256": "6ac14781c8b0aa4c73405a367b9177660d0b213ec19f93f3039fa8f36a2ae9bd",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/jammu-and-kashmir.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/jammu-and-kashmir.pmtiles"
+      ]
+    },
+    {
+      "id": "jharkhand",
+      "name": "Jharkhand",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        83.3281,
+        21.97,
+        87.9628,
+        25.3489
+      ],
+      "bytes": 46466092,
+      "sha256": "b86d6c575cb73497f0577e55f4d16a9893113b5b47bc907665908c5994f413f9",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/jharkhand.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/jharkhand.pmtiles"
+      ]
+    },
+    {
+      "id": "kaduvanur-puducherry",
+      "name": "Kaduvanur (Puducherry)",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        79.6927,
+        11.8124,
+        79.704,
+        11.8245
+      ],
+      "bytes": 435568,
+      "sha256": "21a434dd79f5c7dfe8f39cb18280ff6d0c9cd98ab1eb2987ebdc644fdc6c38c5",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/kaduvanur-puducherry.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/kaduvanur-puducherry.pmtiles"
+      ]
+    },
+    {
+      "id": "karnataka-maharashtra-border",
+      "name": "Karnataka - Maharashtra border",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        74.2657,
+        15.7862,
+        74.3144,
+        15.8303
+      ],
+      "bytes": 640380,
+      "sha256": "77c64e2c33ec8ffef5c7a9938889c68f173bf498d3bf4c825af930bde4cae407",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/karnataka-maharashtra-border.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/karnataka-maharashtra-border.pmtiles"
+      ]
+    },
+    {
+      "id": "karnataka",
+      "name": "Karnataka",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        74.0544,
+        11.5946,
+        78.5876,
+        18.4766
+      ],
+      "bytes": 162726021,
+      "sha256": "bd63759f31bb175ac76a819c3b3c1c0f19803838578212db5a483530f056d087",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/karnataka.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/karnataka.pmtiles"
+      ]
+    },
+    {
+      "id": "kerala",
+      "name": "Kerala",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        74.8641,
+        8.2935,
+        77.4124,
+        12.7961
+      ],
+      "bytes": 126460186,
+      "sha256": "6b9bc5f9da7dc9102e08d72379d016efc6e085a5147136fec768d641f8fdc0b4",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/kerala.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/kerala.pmtiles"
+      ]
+    },
+    {
+      "id": "lakshadweep",
+      "name": "Lakshadweep",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        71.518,
+        8.0648,
+        73.9061,
+        12.601
+      ],
+      "bytes": 1318027,
+      "sha256": "43018540500c469ff567d58ad655dc177fa47b89f8f0180efd7962f9745eb777",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/lakshadweep.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/lakshadweep.pmtiles"
+      ]
+    },
+    {
+      "id": "madhya-pradesh",
+      "name": "Madhya Pradesh",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        74.0327,
+        21.0707,
+        82.8126,
+        26.8696
+      ],
+      "bytes": 196137255,
+      "sha256": "44cf8f9757461c32d7a89fabc7e469022208b7dc6c39558b735ae2a3147482d0",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/madhya-pradesh.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/madhya-pradesh.pmtiles"
+      ]
+    },
+    {
+      "id": "maghval-nagar-haveli-border",
+      "name": "Maghval – Nagar Haveli border",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        72.9864,
+        20.2142,
+        73.0128,
+        20.2373
+      ],
+      "bytes": 405420,
+      "sha256": "a4e7fa56b278a11997b80280ae7f545c72192d07b77ce63d7207a9bc1380dc65",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/maghval-nagar-haveli-border.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/maghval-nagar-haveli-border.pmtiles"
+      ]
+    },
+    {
+      "id": "maharashtra",
+      "name": "Maharashtra",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        72.6526,
+        15.6064,
+        80.8978,
+        22.0303
+      ],
+      "bytes": 205684632,
+      "sha256": "2973e48926d9ed7d17e59d118f9fcaaee77f08b982edb6bf80c3384eed3faceb",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/maharashtra.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/maharashtra.pmtiles"
+      ]
+    },
+    {
+      "id": "manipur",
+      "name": "Manipur",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        92.9707,
+        23.8336,
+        94.7452,
+        25.6921
+      ],
+      "bytes": 12135576,
+      "sha256": "e1b0d2f7739eab241c401b5698c78afc6046b9ece4005cfb23921885c97cb301",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/manipur.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/manipur.pmtiles"
+      ]
+    },
+    {
+      "id": "meghalaya",
+      "name": "Meghalaya",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        89.8144,
+        25.0306,
+        92.8027,
+        26.1182
+      ],
+      "bytes": 13948024,
+      "sha256": "428a4f339941c1f8b79426b41f9018ed3d6e718b7b900fa8fdefcff2500b4818",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/meghalaya.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/meghalaya.pmtiles"
+      ]
+    },
+    {
+      "id": "mizoram",
+      "name": "Mizoram",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        92.2602,
+        21.9401,
+        93.4374,
+        24.5231
+      ],
+      "bytes": 11906085,
+      "sha256": "1a2e5dc8caf3e44d3f9c0332c4e64d58dd4da72bc74991b446c71e3fa2f38ce9",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/mizoram.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/mizoram.pmtiles"
+      ]
+    },
+    {
+      "id": "nagaland",
+      "name": "Nagaland",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        93.3267,
+        25.1984,
+        95.2424,
+        27.0358
+      ],
+      "bytes": 9049231,
+      "sha256": "beb8688baa62d50e6fc10dfecebe4876bc37e46dd7c9baaa77a73fc5776273a5",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/nagaland.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/nagaland.pmtiles"
+      ]
+    },
+    {
+      "id": "nettapakkam-puducherry",
+      "name": "Nettapakkam (Puducherry)",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        79.5994,
+        11.8504,
+        79.6623,
+        11.8913
+      ],
+      "bytes": 605799,
+      "sha256": "a83b418555c3f457486a669c13d25897116668bad4282e7a59022ba3786ca31b",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/nettapakkam-puducherry.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/nettapakkam-puducherry.pmtiles"
+      ]
+    },
+    {
+      "id": "odisha",
+      "name": "Odisha",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        81.3886,
+        17.8123,
+        87.4861,
+        22.5676
+      ],
+      "bytes": 69960013,
+      "sha256": "f4ffc138480fb8aa2a335a600786711d30c478a3e23ccdc8bc92340cf4d0874b",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/odisha.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/odisha.pmtiles"
+      ]
+    },
+    {
+      "id": "puducherry",
+      "name": "Puducherry",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        75.5266,
+        10.8277,
+        82.3137,
+        16.7617
+      ],
+      "bytes": 4705776,
+      "sha256": "700efe9296e012e7934d85db6031323118fdfe6393c3f06e3866052016cbfa1e",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/puducherry.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/puducherry.pmtiles"
+      ]
+    },
+    {
+      "id": "punjab",
+      "name": "Punjab",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        73.8798,
+        29.5429,
+        76.9391,
+        32.5112
+      ],
+      "bytes": 51762227,
+      "sha256": "fe0cfa71c0d156a5a15403d7b04866163f9424e49903e0d23215930e7e52c429",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/punjab.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/punjab.pmtiles"
+      ]
+    },
+    {
+      "id": "rajasthan",
+      "name": "Rajasthan",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        69.4844,
+        23.0587,
+        78.272,
+        30.1983
+      ],
+      "bytes": 169677592,
+      "sha256": "0a2e9ee9f1a808a66d97740673a148dfabe6822484748e1b5f48e5d0be1d35b3",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/rajasthan.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/rajasthan.pmtiles"
+      ]
+    },
+    {
+      "id": "sikkim",
+      "name": "Sikkim",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        88.012,
+        27.0793,
+        88.9207,
+        28.124
+      ],
+      "bytes": 6180978,
+      "sha256": "91250bbf8af7e876d64c5d40cb3030ba34bd15bebb107e26546d9a1c5266cccb",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/sikkim.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/sikkim.pmtiles"
+      ]
+    },
+    {
+      "id": "tamil-nadu",
+      "name": "Tamil Nadu",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        76.2329,
+        8.0769,
+        80.3593,
+        13.5639
+      ],
+      "bytes": 143818216,
+      "sha256": "d852439e75b40285ca6ab2e278689d13dd5f7791c407d76026f6dffa36e10621",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/tamil-nadu.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/tamil-nadu.pmtiles"
+      ]
+    },
+    {
+      "id": "telangana",
+      "name": "Telangana",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        77.2366,
+        15.8364,
+        81.3226,
+        19.9173
+      ],
+      "bytes": 90538712,
+      "sha256": "e670f6dde2226f60ef8bff57d1e42b0785435a60ff47ad96950a24441e608f71",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/telangana.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/telangana.pmtiles"
+      ]
+    },
+    {
+      "id": "tripura",
+      "name": "Tripura",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        91.1508,
+        22.9376,
+        92.3358,
+        24.5309
+      ],
+      "bytes": 6787408,
+      "sha256": "3cddc9e73cb093ab8899c62eae871506c1d3dd1a43a3137cf6f39a259ff7796a",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/tripura.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/tripura.pmtiles"
+      ]
+    },
+    {
+      "id": "uttar-pradesh",
+      "name": "Uttar Pradesh",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        77.0839,
+        23.8706,
+        84.6345,
+        30.4064
+      ],
+      "bytes": 173217895,
+      "sha256": "31eac837dd4bb13ddce9073e5b548373000e1ffcf1abbf20bae2753d1e413efb",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/uttar-pradesh.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/uttar-pradesh.pmtiles"
+      ]
+    },
+    {
+      "id": "uttarakhand",
+      "name": "Uttarakhand",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        77.5713,
+        28.7243,
+        81.0455,
+        31.459
+      ],
+      "bytes": 55453365,
+      "sha256": "9dbb153360a79a21d7df046fac0b482145cac7cba3d028a84132198cfb3a4431",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/uttarakhand.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/uttarakhand.pmtiles"
+      ]
+    },
+    {
+      "id": "west-bengal",
+      "name": "West Bengal",
+      "kind": "vector",
+      "schema": "openmaptiles",
+      "maxzoom": 14,
+      "bbox": [
+        85.8197,
+        21.5473,
+        89.8826,
+        27.2211
+      ],
+      "bytes": 96730736,
+      "sha256": "1cd1b6e51b63dc47654abf1ff73578a81a93aa93bf784b40cfc078a277c95fcd",
+      "urls": [
+        "https://github.com/trailblaze-open/trailblaze-map-packs/releases/download/packs-2026-12/west-bengal.pmtiles",
+        "https://huggingface.co/datasets/trailblaze-open/trailblaze-map-packs/resolve/main/packs-2026-12/west-bengal.pmtiles"
+      ]
+    }
+  ]
+}
