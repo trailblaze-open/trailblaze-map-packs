@@ -1,0 +1,109 @@
+# Offline map packs for India: OpenStreetMap's India extract (Geofabrik)
+# made into a vector map (OpenMapTiles schema, zoom 0-14, Planetiler), as
+# one PMTiles file for all of India and one per state/union territory cut
+# along its OpenStreetMap border. Published as a release with manifest.json
+# (what the app reads), copied to Hugging Face. Monthly, or by hand.
+name: Monthly map packs
+
+on:
+  schedule:
+    - cron: "17 3 2 * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: packs
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_REPO: ${{ vars.HF_REPO }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Room on the disk (the build needs about 20 GB)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+
+      - name: Tools (Planetiler, pmtiles, osmium)
+        run: |
+          gh release download v0.11.1 --repo onthegomap/planetiler --pattern planetiler.jar
+          gh release download v1.31.2 --repo protomaps/go-pmtiles --pattern 'go-pmtiles_1.31.2_Linux_x86_64.tar.gz'
+          tar xzf go-pmtiles_1.31.2_Linux_x86_64.tar.gz pmtiles
+          sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
+
+      - name: OpenStreetMap's India extract (Geofabrik)
+        run: curl -fsSL -A "TrailBlaze map packs (https://github.com/${{ github.repository }})" -o india.osm.pbf https://download.geofabrik.de/asia/india-latest.osm.pbf
+
+      - name: The vector map for all of India
+        run: |
+          mkdir -p out
+          java -Xmx12g -jar planetiler.jar --osm-path=india.osm.pbf --download --maxzoom=14 \
+            --output=out/india.pmtiles --force --nodemap-type=array --storage=mmap
+          rm -rf data/sources/*.zip data/tmp
+
+      - name: One pack per state, along its border
+        run: |
+          osmium tags-filter india.osm.pbf r/boundary=administrative -o boundaries.osm.pbf
+          osmium export boundaries.osm.pbf -f geojson -o boundaries.geojson --geometry-types=polygon
+          node tools/states.mjs boundaries.geojson regions
+          for f in regions/*.geojson; do
+            s=$(basename "$f" .geojson)
+            ./pmtiles extract out/india.pmtiles "out/$s.pmtiles" --region="$f"
+          done
+          ls -la out
+
+      - name: Manifest
+        run: |
+          TAG="packs-$(date -u +%Y-%m)"
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
+          node tools/manifest.mjs out regions/states.json "$TAG" "${{ github.repository }}" "$HF_REPO"
+
+      - name: Release (files over 2 GB can't be attached and are left to Hugging Face)
+        run: |
+          mkdir -p big
+          find out -name '*.pmtiles' -size +1990M -print -exec mv {} big/ \;
+          gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" out/*.pmtiles out/manifest.json --title "Map packs $(date -u +%B\ %Y)" \
+            --notes "Offline maps for India from OpenStreetMap (© OpenStreetMap contributors, ODbL), built $(date -u +%F). manifest.json lists every pack with its size and SHA-256."
+
+      - name: Copy to Hugging Face
+        if: ${{ env.HF_TOKEN != '' && env.HF_REPO != '' }}
+        run: |
+          pip install -q "huggingface_hub>=0.25"
+          python - <<'EOF'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          repo = os.environ["HF_REPO"]
+          api.create_repo(repo, repo_type="dataset", exist_ok=True)
+          api.upload_folder(repo_id=repo, repo_type="dataset", folder_path="out", path_in_repo=os.environ["TAG"],
+                            commit_message=f"Map packs {os.environ['TAG']}")
+          api.upload_file(repo_id=repo, repo_type="dataset", path_or_fileobj="out/manifest.json", path_in_repo="manifest.json",
+                          commit_message="Latest manifest")
+          EOF
+
+      - name: The latest manifest, where the app looks
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp out/manifest.json manifest.json
+          git add manifest.json
+          git diff --cached --quiet || (git commit -q -m "Map packs $TAG" && git push -q)

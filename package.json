@@ -1,0 +1,10 @@
+{
+  "name": "trailblaze-map-packs",
+  "private": true,
+  "type": "module",
+  "description": "Offline map packs for India, built monthly from OpenStreetMap for the TrailBlaze app.",
+  "license": "ODbL-1.0",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

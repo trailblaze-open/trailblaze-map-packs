@@ -1,0 +1,11 @@
+node_modules/
+*.pbf
+*.pmtiles
+out/
+big/
+regions/
+data/
+*.geojson
+planetiler.jar
+pmtiles
+*.tar.gz
